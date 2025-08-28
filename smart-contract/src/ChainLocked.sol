@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
-import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
+import {ERC1155} from "@openzeppelin/contracts/token/ERC1155/ERC1155.sol";
 
 // Layout of Contract:
 // version
@@ -24,7 +24,7 @@ import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 // private
 // view & pure functions
 
-contract ChainLocked is ERC721 {
+contract ChainLocked is ERC1155 {
     // ERRORS
 
     // STATE VARIABLES
@@ -34,7 +34,7 @@ contract ChainLocked is ERC721 {
     // MODIFIERS
 
     // FUNCTIONS
-    constructor() ERC721("ChainLocked", "CL") {}
+    constructor() ERC1155("ipfs://") {}
 
     // EXTERNAL FUNCTIONS
 
